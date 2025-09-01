@@ -1,0 +1,64 @@
+:root {
+  background: rgb(34, 33, 33);
+  color: rgb(231, 117, 17);
+  font-family: 'MyFont';
+  background: linear-gradient(to right, #000000, #2A5298);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('./assets/fonts/digital-7.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-top: 100px;
+
+}
+
+#contador {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5rem;
+  margin: 20px 0;
+}
+.inputs {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.inputs label {
+  font-size: 1.2rem;
+} 
+#controles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+button {
+  background: none;
+  border: none;
+  color: rgb(231, 117, 17);
+  font-size: 2rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.intext {
+  background: #222121;
+  border: 1px solid #e77511;
+  color: #e77511;
+  padding: 5px;
+  border-radius: 5px;
+  width: 80px;
+  text-align: center;
+}
